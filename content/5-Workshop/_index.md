@@ -27,7 +27,7 @@ The workshop is divided into group roles for parallel development:
 
 ### System Architecture
 
-![System Architecture Diagram](/static/images/5-Workshop/NewSystemArch.drawio.png)
+![System Architecture Diagram](/images/5-Workshop/NewSystemArch.drawio.png)
 
 ---
 

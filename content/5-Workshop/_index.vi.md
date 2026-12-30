@@ -27,7 +27,7 @@ Workshop được phân chia theo vai trò nhóm để dễ triển khai song so
 
 ### Kiến trúc tổng thể
 
-![System Architecture Diagram](/static/images/5-Workshop/flyora-architecture.png)
+![System Architecture Diagram](/images/5-Workshop/NewSystemArch.drawio.png)
 
 ---
 
